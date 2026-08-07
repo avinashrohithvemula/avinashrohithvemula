@@ -6,7 +6,8 @@ Computer Science student at GITAM with a strong interest in software engineering
 - Java Full Stack Development
 - Data Structures & Algorithms
 - Building Project AEGIS – A Crypto Paper Trading Platform
-- Building production-ready software
+- learn machine learning 
+
 
 ## Technologies
 - Java
@@ -17,7 +18,7 @@ Computer Science student at GITAM with a strong interest in software engineering
 - GitHub
 
 ## Currently Learning
-- Java Collections Framework
+- Java full stack 
 - Advanced Java
 - Machine Learning
 - Spring Boot (Upcoming)
@@ -27,6 +28,5 @@ Computer Science student at GITAM with a strong interest in software engineering
 - Master Java Full Stack Development
 - Build production-ready projects
 - Solve 300+ DSA problems
-- Secure a Software Development Internship
 
 
